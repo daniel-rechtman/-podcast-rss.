@@ -1616,7 +1616,7 @@ Learn English with real news in a simple and practical way. The I-FAL English Po
         <itunes:author>יוני כהן</itunes:author>
         <itunes:duration>00:04:30</itunes:duration>
     </item>
-<lastBuildDate>Thu, 26 Nov 2026 05:01:27 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 05:01:58 GMT</lastBuildDate>
 
     <item>
         <guid isPermaLink="false">6adadc6e020ed05539c15894</guid>
@@ -4776,6 +4776,20 @@ Learn English with real news in a simple and practical way. The I-FAL English Po
         <description>We share the surprising story behind the famous Teletubbies sun baby. Then, we look at why using AI in court can lead to big problems. Finally, discover how a struggling band turned their music into an Israeli classic.</description>
         <itunes:subtitle>We share the surprising story behind the famous Teletubbies sun baby.</itunes:subtitle>
         <ifal:ageGroup>3</ifal:ageGroup>
+        <platform:spotify>https://open.spotify.com/show/5TYrVXlnPILBfxWSqKTIsi</platform:spotify>
+        <platform:applePodcast>https://podcasts.apple.com/us/podcast/english-learning-podcast-learn-english-through-real/id1884426356</platform:applePodcast>
+        <itunes:author>יוני כהן</itunes:author>
+        <itunes:duration>00:04:30</itunes:duration>
+    </item>
+
+    <item>
+        <guid isPermaLink="false">6b0bb1bc3b4539ffa3ddfc53</guid>
+        <title>Style, Criticism, and Confidence מתחילים</title>
+        <pubDate>Sun, 29 Nov 2026 05:01:48 GMT</pubDate>
+        <enclosure url="https://base44.app/api/apps/68514fa748ce1e5f14a82af3/files/mp/public/68514fa748ce1e5f14a82af3/6d780a22a918a915503d1da50a8b06b2_episode-1795928516954-auto-1795928508358.mp3" type="audio/mpeg" length="8704878"/>
+        <description>A news anchor faced rude comments about her work clothes. We talk about how she stood up for herself with style. Learn how to deal with unwanted criticism in a professional way.</description>
+        <itunes:subtitle>A news anchor faced rude comments about her work clothes.</itunes:subtitle>
+        <ifal:ageGroup>1</ifal:ageGroup>
         <platform:spotify>https://open.spotify.com/show/5TYrVXlnPILBfxWSqKTIsi</platform:spotify>
         <platform:applePodcast>https://podcasts.apple.com/us/podcast/english-learning-podcast-learn-english-through-real/id1884426356</platform:applePodcast>
         <itunes:author>יוני כהן</itunes:author>
