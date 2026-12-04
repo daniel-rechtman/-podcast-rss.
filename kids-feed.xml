@@ -64,7 +64,7 @@ Fun, short English episodes for children: stories, songs, simple vocabulary and 
         <itunes:author>יוני כהן</itunes:author>
         <itunes:duration>00:04:30</itunes:duration>
     </item>
-<lastBuildDate>Wed, 02 Dec 2026 05:01:54 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 05:04:51 GMT</lastBuildDate>
 
     <item>
         <guid>6aa8c320fa9444da4f50cba9</guid>
@@ -1544,6 +1544,20 @@ Fun, short English episodes for children: stories, songs, simple vocabulary and 
         <description>Come join us for a fun day at the zoo. We will give yummy fish to the happy penguins! 🐧</description>
         <itunes:subtitle>Come join us for a fun day at the zoo.</itunes:subtitle>
         <ifal:ageGroup>7-9</ifal:ageGroup>
+        <platform:spotify>https://open.spotify.com/show/77M0hXcPh9POoEjD5hgkyp</platform:spotify>
+        <platform:applePodcast>https://podcasts.apple.com/podcast/id6816877154</platform:applePodcast>
+        <itunes:author>יוני כהן</itunes:author>
+        <itunes:duration>00:04:30</itunes:duration>
+    </item>
+
+    <item>
+        <guid isPermaLink="false">6b1249dc7b30648be478ce9e</guid>
+        <title>לומדים אנגלית עם IFAL Kids | Floating in Space</title>
+        <pubDate>Fri, 04 Dec 2026 05:04:28 GMT</pubDate>
+        <enclosure url="https://base44.app/api/apps/68514fa748ce1e5f14a82af3/files/mp/public/68514fa748ce1e5f14a82af3/321084c7397bdb97104718271ebe5f75_episode-1796360689079-auto-1796360668368.mp3" type="audio/mpeg" length="5462743"/>
+        <description>Come fly with us to the stars! See how astronauts eat and sleep in the sky. 🚀</description>
+        <itunes:subtitle>Come fly with us to the stars!</itunes:subtitle>
+        <ifal:ageGroup>10-12</ifal:ageGroup>
         <platform:spotify>https://open.spotify.com/show/77M0hXcPh9POoEjD5hgkyp</platform:spotify>
         <platform:applePodcast>https://podcasts.apple.com/podcast/id6816877154</platform:applePodcast>
         <itunes:author>יוני כהן</itunes:author>
