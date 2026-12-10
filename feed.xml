@@ -1616,7 +1616,7 @@ Learn English with real news in a simple and practical way. The I-FAL English Po
         <itunes:author>יוני כהן</itunes:author>
         <itunes:duration>00:04:30</itunes:duration>
     </item>
-<lastBuildDate>Tue, 08 Dec 2026 05:04:01 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 05:05:03 GMT</lastBuildDate>
 
     <item>
         <guid isPermaLink="false">6adadc6e020ed05539c15894</guid>
@@ -4846,6 +4846,20 @@ Learn English with real news in a simple and practical way. The I-FAL English Po
         <description>In this episode, we talk about the latest film award nominations and the big move in the Israeli food industry. We also cover exciting news about a successful local startup exit. Finally, we look at why the stock markets are having a challenging week.</description>
         <itunes:subtitle>In this episode, we talk about the latest film award nominations and the big move in the Israeli food industry.</itunes:subtitle>
         <ifal:ageGroup>2</ifal:ageGroup>
+        <platform:spotify>https://open.spotify.com/show/5TYrVXlnPILBfxWSqKTIsi</platform:spotify>
+        <platform:applePodcast>https://podcasts.apple.com/us/podcast/english-learning-podcast-learn-english-through-real/id1884426356</platform:applePodcast>
+        <itunes:author>יוני כהן</itunes:author>
+        <itunes:duration>00:04:30</itunes:duration>
+    </item>
+
+    <item>
+        <guid isPermaLink="false">6b1a32f764bba6d9f011cd27</guid>
+        <title>Music, Stories, and Stars מתקדמים</title>
+        <pubDate>Thu, 10 Dec 2026 05:04:55 GMT</pubDate>
+        <enclosure url="https://base44.app/api/apps/68514fa748ce1e5f14a82af3/files/mp/public/68514fa748ce1e5f14a82af3/08d87339e1f2a4aeadb60b3fb6a03533_episode-1796879101188-auto-1796879094749.mp3" type="audio/mpeg" length="5842276"/>
+        <description>In this episode, we talk about Yotam Silberstein, a talented guitarist who loves experimenting with different music styles. We also explore the fascinating life of the singer Esther Ofarim and her journey from Safed to global fame. Finally, we share some exciting new music releases from local artists to brighten your week.</description>
+        <itunes:subtitle>In this episode, we talk about Yotam Silberstein, a talented guitarist who loves experimenting with different music styles.</itunes:subtitle>
+        <ifal:ageGroup>3</ifal:ageGroup>
         <platform:spotify>https://open.spotify.com/show/5TYrVXlnPILBfxWSqKTIsi</platform:spotify>
         <platform:applePodcast>https://podcasts.apple.com/us/podcast/english-learning-podcast-learn-english-through-real/id1884426356</platform:applePodcast>
         <itunes:author>יוני כהן</itunes:author>
