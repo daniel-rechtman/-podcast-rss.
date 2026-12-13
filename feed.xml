@@ -1616,7 +1616,7 @@ Learn English with real news in a simple and practical way. The I-FAL English Po
         <itunes:author>יוני כהן</itunes:author>
         <itunes:duration>00:04:30</itunes:duration>
     </item>
-<lastBuildDate>Thu, 10 Dec 2026 05:05:03 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 05:03:29 GMT</lastBuildDate>
 
     <item>
         <guid isPermaLink="false">6adadc6e020ed05539c15894</guid>
@@ -4860,6 +4860,20 @@ Learn English with real news in a simple and practical way. The I-FAL English Po
         <description>In this episode, we talk about Yotam Silberstein, a talented guitarist who loves experimenting with different music styles. We also explore the fascinating life of the singer Esther Ofarim and her journey from Safed to global fame. Finally, we share some exciting new music releases from local artists to brighten your week.</description>
         <itunes:subtitle>In this episode, we talk about Yotam Silberstein, a talented guitarist who loves experimenting with different music styles.</itunes:subtitle>
         <ifal:ageGroup>3</ifal:ageGroup>
+        <platform:spotify>https://open.spotify.com/show/5TYrVXlnPILBfxWSqKTIsi</platform:spotify>
+        <platform:applePodcast>https://podcasts.apple.com/us/podcast/english-learning-podcast-learn-english-through-real/id1884426356</platform:applePodcast>
+        <itunes:author>יוני כהן</itunes:author>
+        <itunes:duration>00:04:30</itunes:duration>
+    </item>
+
+    <item>
+        <guid isPermaLink="false">6b1e27157ac78e2f6efb958a</guid>
+        <title>Music, Movies, and Memories מתחילים</title>
+        <pubDate>Sun, 13 Dec 2026 05:03:17 GMT</pubDate>
+        <enclosure url="https://base44.app/api/apps/68514fa748ce1e5f14a82af3/files/mp/public/68514fa748ce1e5f14a82af3/a3d0adcdc4f5712029730a861cf2d1c5_episode-1797138206853-auto-1797138196803.mp3" type="audio/mpeg" length="10028973"/>
+        <description>In this episode, we talk about Carly Simon&apos;s brave return to music after many years. We also hear about Israeli artist Ohad Fishof returning to his old high school. Finally, we celebrate an Israeli actor being named one of the best in a famous magazine.</description>
+        <itunes:subtitle>In this episode, we talk about Carly Simon&apos;s brave return to music after many years.</itunes:subtitle>
+        <ifal:ageGroup>1</ifal:ageGroup>
         <platform:spotify>https://open.spotify.com/show/5TYrVXlnPILBfxWSqKTIsi</platform:spotify>
         <platform:applePodcast>https://podcasts.apple.com/us/podcast/english-learning-podcast-learn-english-through-real/id1884426356</platform:applePodcast>
         <itunes:author>יוני כהן</itunes:author>
