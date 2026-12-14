@@ -64,7 +64,7 @@ Fun, short English episodes for children: stories, songs, simple vocabulary and 
         <itunes:author>יוני כהן</itunes:author>
         <itunes:duration>00:04:30</itunes:duration>
     </item>
-<lastBuildDate>Fri, 11 Dec 2026 05:01:50 GMT</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 05:02:19 GMT</lastBuildDate>
 
     <item>
         <guid>6aa8c320fa9444da4f50cba9</guid>
@@ -1600,6 +1600,20 @@ Fun, short English episodes for children: stories, songs, simple vocabulary and 
         <description>Let us explore how your favorite videos travel through the air. It is like a super fast digital hug for your tablet! 🚀</description>
         <itunes:subtitle>Let us explore how your favorite videos travel through the air.</itunes:subtitle>
         <ifal:ageGroup>10-12</ifal:ageGroup>
+        <platform:spotify>https://open.spotify.com/show/77M0hXcPh9POoEjD5hgkyp</platform:spotify>
+        <platform:applePodcast>https://podcasts.apple.com/podcast/id6816877154</platform:applePodcast>
+        <itunes:author>יוני כהן</itunes:author>
+        <itunes:duration>00:04:30</itunes:duration>
+    </item>
+
+    <item>
+        <guid isPermaLink="false">6b1f784d8c95a367c2c4211d</guid>
+        <title>לומדים אנגלית עם IFAL Kids | Where Is Teddy&apos;s Bed?</title>
+        <pubDate>Mon, 14 Dec 2026 05:02:05 GMT</pubDate>
+        <enclosure url="https://base44.app/api/apps/68514fa748ce1e5f14a82af3/files/mp/public/68514fa748ce1e5f14a82af3/e603bb5c5184e5972d05bc693a80105c_episode-1797224538067-auto-1797224525015.mp3" type="audio/mpeg" length="4385044"/>
+        <description>Join our fuzzy friend on a happy search through his house. Let&apos;s find his cozy bed together! 🧸</description>
+        <itunes:subtitle>Join our fuzzy friend on a happy search through his house.</itunes:subtitle>
+        <ifal:ageGroup>4-6</ifal:ageGroup>
         <platform:spotify>https://open.spotify.com/show/77M0hXcPh9POoEjD5hgkyp</platform:spotify>
         <platform:applePodcast>https://podcasts.apple.com/podcast/id6816877154</platform:applePodcast>
         <itunes:author>יוני כהן</itunes:author>
