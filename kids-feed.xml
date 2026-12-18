@@ -64,7 +64,7 @@ Fun, short English episodes for children: stories, songs, simple vocabulary and 
         <itunes:author>יוני כהן</itunes:author>
         <itunes:duration>00:04:30</itunes:duration>
     </item>
-<lastBuildDate>Wed, 16 Dec 2026 05:03:04 GMT</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 05:02:06 GMT</lastBuildDate>
 
     <item>
         <guid>6aa8c320fa9444da4f50cba9</guid>
@@ -1628,6 +1628,20 @@ Fun, short English episodes for children: stories, songs, simple vocabulary and 
         <description>Meet a big dragon who likes to play games. He is very scared of tiny butterflies! 🐉</description>
         <itunes:subtitle>Meet a big dragon who likes to play games.</itunes:subtitle>
         <ifal:ageGroup>7-9</ifal:ageGroup>
+        <platform:spotify>https://open.spotify.com/show/77M0hXcPh9POoEjD5hgkyp</platform:spotify>
+        <platform:applePodcast>https://podcasts.apple.com/podcast/id6816877154</platform:applePodcast>
+        <itunes:author>יוני כהן</itunes:author>
+        <itunes:duration>00:04:30</itunes:duration>
+    </item>
+
+    <item>
+        <guid isPermaLink="false">6b24be3bc92ef39c1e7cfeb7</guid>
+        <title>לומדים אנגלית עם IFAL Kids | Super Silly Sports!</title>
+        <pubDate>Fri, 18 Dec 2026 05:01:47 GMT</pubDate>
+        <enclosure url="https://base44.app/api/apps/68514fa748ce1e5f14a82af3/files/mp/public/68514fa748ce1e5f14a82af3/10622b78a373357a8b511cf36723f4c5_episode-1797570125129-auto-1797570107617.mp3" type="audio/mpeg" length="5109112"/>
+        <description>Come play with us and learn about the craziest games ever. It is time to run, jump, and have big fun! ⚽</description>
+        <itunes:subtitle>Come play with us and learn about the craziest games ever.</itunes:subtitle>
+        <ifal:ageGroup>10-12</ifal:ageGroup>
         <platform:spotify>https://open.spotify.com/show/77M0hXcPh9POoEjD5hgkyp</platform:spotify>
         <platform:applePodcast>https://podcasts.apple.com/podcast/id6816877154</platform:applePodcast>
         <itunes:author>יוני כהן</itunes:author>
