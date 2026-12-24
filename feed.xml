@@ -1616,7 +1616,7 @@ Learn English with real news in a simple and practical way. The I-FAL English Po
         <itunes:author>יוני כהן</itunes:author>
         <itunes:duration>00:04:30</itunes:duration>
     </item>
-<lastBuildDate>Tue, 22 Dec 2026 05:02:34 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 05:04:25 GMT</lastBuildDate>
 
     <item>
         <guid isPermaLink="false">6adadc6e020ed05539c15894</guid>
@@ -4930,6 +4930,22 @@ Learn English with real news in a simple and practical way. The I-FAL English Po
         <description>In this episode, we talk about the singer Tamir Grinberg and his cancelled show in Vietnam. We also share exciting news about the 90s band Ace of Base coming to Israel. Finally, we look at why the latest Marvel movie is getting mixed reviews from fans.</description>
         <itunes:subtitle>In this episode, we talk about the singer Tamir Grinberg and his cancelled show in Vietnam.</itunes:subtitle>
         <ifal:ageGroup>2</ifal:ageGroup>
+        <platform:spotify>https://open.spotify.com/show/5TYrVXlnPILBfxWSqKTIsi</platform:spotify>
+        <platform:applePodcast>https://podcasts.apple.com/us/podcast/english-learning-podcast-learn-english-through-real/id1884426356</platform:applePodcast>
+        <itunes:author>יוני כהן</itunes:author>
+        <itunes:duration>00:04:30</itunes:duration>
+    </item>
+
+    <item>
+        <guid isPermaLink="false">6b2ca7cfc34987fedc51969c</guid>
+        <title>Goodbyes, Headlines, and New Beginnings מתקדמים</title>
+        <pubDate>Thu, 24 Dec 2026 05:04:15 GMT</pubDate>
+        <enclosure url="https://base44.app/api/apps/68514fa748ce1e5f14a82af3/files/mp/public/68514fa748ce1e5f14a82af3/f5a3017fd3811782a6c301ac54c8bb7c_episode-1798088662544-auto-1798088654734.mp3" type="audio/mpeg" length="7755275"/>
+        <description>We remember actor Clint Eastwood and learn about a band’s final show.
+We also talk about a data leak and a worker’s new start in tech.
+Listen for simple English and useful words from the news.</description>
+        <itunes:subtitle>We remember actor Clint Eastwood and learn about a band’s final show.</itunes:subtitle>
+        <ifal:ageGroup>3</ifal:ageGroup>
         <platform:spotify>https://open.spotify.com/show/5TYrVXlnPILBfxWSqKTIsi</platform:spotify>
         <platform:applePodcast>https://podcasts.apple.com/us/podcast/english-learning-podcast-learn-english-through-real/id1884426356</platform:applePodcast>
         <itunes:author>יוני כהן</itunes:author>
