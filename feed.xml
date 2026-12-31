@@ -1616,7 +1616,7 @@ Learn English with real news in a simple and practical way. The I-FAL English Po
         <itunes:author>יוני כהן</itunes:author>
         <itunes:duration>00:04:30</itunes:duration>
     </item>
-<lastBuildDate>Tue, 29 Dec 2026 05:04:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 05:03:29 GMT</lastBuildDate>
 
     <item>
         <guid isPermaLink="false">6adadc6e020ed05539c15894</guid>
@@ -4978,6 +4978,22 @@ Explore big music moments, exciting comebacks, and artists from around the world
 We also look at film and culture news from Israel.</description>
         <itunes:subtitle>Meet the new leader of LeumiTech and discover her career journey.</itunes:subtitle>
         <ifal:ageGroup>2</ifal:ageGroup>
+        <platform:spotify>https://open.spotify.com/show/5TYrVXlnPILBfxWSqKTIsi</platform:spotify>
+        <platform:applePodcast>https://podcasts.apple.com/us/podcast/english-learning-podcast-learn-english-through-real/id1884426356</platform:applePodcast>
+        <itunes:author>יוני כהן</itunes:author>
+        <itunes:duration>00:04:30</itunes:duration>
+    </item>
+
+    <item>
+        <guid isPermaLink="false">6b35e216054691bd4c2e184d</guid>
+        <title>AI, Music, and New Beginnings מתקדמים</title>
+        <pubDate>Thu, 31 Dec 2026 05:03:18 GMT</pubDate>
+        <enclosure url="https://base44.app/api/apps/68514fa748ce1e5f14a82af3/files/mp/public/68514fa748ce1e5f14a82af3/99f5a0b2b8f98e9bc514c299ad9c47a7_episode-1798693407124-auto-1798693398096.mp3" type="audio/mpeg" length="8901319"/>
+        <description>Meet a singer selling out arenas and a writer who remembers making her first book.
+We also explore new leaders, AI agents, and how one person can run a business.
+Listen, learn useful English, and discover how work and creativity are changing.</description>
+        <itunes:subtitle>Meet a singer selling out arenas and a writer who remembers making her first book.</itunes:subtitle>
+        <ifal:ageGroup>3</ifal:ageGroup>
         <platform:spotify>https://open.spotify.com/show/5TYrVXlnPILBfxWSqKTIsi</platform:spotify>
         <platform:applePodcast>https://podcasts.apple.com/us/podcast/english-learning-podcast-learn-english-through-real/id1884426356</platform:applePodcast>
         <itunes:author>יוני כהן</itunes:author>
